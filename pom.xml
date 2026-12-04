@@ -4,7 +4,7 @@
 
   <groupId>org.mitre.fhir</groupId>
   <artifactId>inferno-reference-server</artifactId>
-  <version>5.0.0</version>
+  <version>5.0.1</version>
   <packaging>war</packaging>
 
   <name>Inferno FHIR Reference Server</name>
@@ -13,7 +13,7 @@
     <maven.compiler.source>17</maven.compiler.source>
     <maven.compiler.target>17</maven.compiler.target>
     <hapi.version>8.12.1</hapi.version>
-    <jetty_version>12.0.40</jetty_version>
+    <jetty_version>12.0.41</jetty_version>
     <checkstyle.plugin.version>3.3.1</checkstyle.plugin.version>
     <checkstyle.version>10.15.0</checkstyle.version>
     <checkstyle.config>config/checkstyle/checkstyle.xml</checkstyle.config>
@@ -154,7 +154,7 @@
 	<dependency>
 	  <groupId>org.json</groupId>
 	  <artifactId>json</artifactId>
-	  <version>20240303</version>
+	  <version>20260814</version>
 	</dependency>
 
 		<!-- https://mvnrepository.com/artifact/org.webjars/bootstrap -->
