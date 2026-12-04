@@ -1,5 +1,14 @@
 # Changelog
 
+## 5.0.1
+
+### Changes
+
+- **Java 17.0.21.1** in the Docker image, by moving the base image to Jetty 12.0.41
+  (`jetty:12.0.41-jdk17`). This addresses the Java4Shell vulnerability.
+- **Dependency upgrades** to address known vulnerabilities: Jetty 12.0.41 and org.json 20260814.
+- **Ruby gems for `upload.rb` updated** to their latest versions, including httparty 0.25.1.
+
 ## 5.0.0
 
 ### Upgrade steps
